@@ -1,0 +1,6 @@
+{
+  "name": "StatMaster AI",
+  "description": "An expert stats assistant with distribution tables, scientific calculators, an R editor, visualizers, and an AI tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

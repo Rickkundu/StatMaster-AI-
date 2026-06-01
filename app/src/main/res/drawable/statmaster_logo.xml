@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Gaussian Normal Distribution Bell Curve -->
+    <path
+        android:strokeColor="#A5F3FC"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M 12,85 C 28,85 32,25 50,25 C 68,25 72,85 88,85" />
+
+    <!-- Sigma Symbol (Σ) in absolute focus -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 38,38 L 60,38 L 47,51 L 60,64 L 38,64 L 38,60 L 51,60 L 41,51 L 51,42 L 38,42 Z" />
+
+    <!-- Connected AI/Data Nodes -->
+    <!-- Node Line -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M 50,25 L 68,15" />
+
+    <!-- AI Node Circle 1 -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M 68,15 m -4,0 a 4,4 0 1,1 8,0 a 4,4 0 1,1 -8,0" />
+
+    <!-- Secondary Node Line -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M 68,15 L 78,22" />
+
+    <!-- AI Node Circle 2 -->
+    <path
+        android:fillColor="#06B6D4"
+        android:pathData="M 78,22 m -2.5,0 a 2.5,2.5 0 1,1 5,0 a 2.5,2.5 0 1,1 -5,0" />
+
+</vector>

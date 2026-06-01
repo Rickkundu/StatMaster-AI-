@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Center the StatMaster Vector Logo elements inside the 108dp adaptive launcher -->
+    <group
+        android:translateX="14"
+        android:translateY="14">
+        
+        <!-- Gaussian Normal Distribution Bell Curve -->
+        <path
+            android:strokeColor="#A5F3FC"
+            android:strokeWidth="2.8"
+            android:strokeLineCap="round"
+            android:pathData="M 10,68 C 22,68 25,20 40,20 C 55,20 58,68 70,68" />
+
+        <!-- Sigma Symbol (Σ) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M 30,30 L 48,30 L 37,40 L 48,50 L 30,50 L 30,47 L 41,47 L 33,40 L 41,33 L 30,33 Z" />
+
+        <!-- Connected AI/Data Nodes -->
+        <!-- Node Line -->
+        <path
+            android:strokeColor="#38BDF8"
+            android:strokeWidth="2.0"
+            android:strokeLineCap="round"
+            android:pathData="M 40,20 L 54,12" />
+
+        <!-- AI Node Circle 1 -->
+        <path
+            android:fillColor="#38BDF8"
+            android:pathData="M 54,12 m -3.2,0 a 3.2,3.2 0 1,1 6.4,0 a 3.2,3.2 0 1,1 -6.4,0" />
+
+        <!-- Secondary Node Line -->
+        <path
+            android:strokeColor="#38BDF8"
+            android:strokeWidth="1.2"
+            android:strokeLineCap="round"
+            android:pathData="M 54,12 L 62,18" />
+
+        <!-- AI Node Circle 2 -->
+        <path
+            android:fillColor="#06B6D4"
+            android:pathData="M 62,18 m -2,0 a 2,2 0 1,1 4,0 a 2,2 0 1,1 -4,0" />
+            
+    </group>
+</vector>
